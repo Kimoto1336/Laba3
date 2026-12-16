@@ -45,7 +45,7 @@ const tariffNames = {
 
 const database = {
     name: "GraciaFitnessDB",
-    version: 1,
+    version: 2,
     connection: null,
 
     open: function () {
