@@ -15,7 +15,7 @@ const initialServices = [
         description: "Стретчинг (Stretching) – это комплекс упражнений, направленных на интенсивную растяжку связок, а также всех групп мышц, повышение их эластичности, чувствительности и тонуса.",
         priceFrom: 500,
         image: "stretching.jpg",
-        prices: { value: 500, comfort: 550, intensive: 600 }
+        prices: { value: 500, comfort: 650, intensive: 600 }
     },
     {
         id: 3,
