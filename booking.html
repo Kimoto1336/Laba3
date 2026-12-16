@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Запись на пробное занятие — Грация</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html">Грация</a>
+            <nav class="main-nav">
+                <a href="index.html">Главная</a>
+                <a href="services.html">Услуги</a>
+                <a href="contacts.html">Контакты</a>
+            </nav>
+            <a class="button button-small" href="booking.html">Записаться</a>
+        </div>
+    </header>
+
+    <main class="section section-soft">
+        <div class="container">
+            <div class="page-title page-title-small">
+                <h1>Запись на пробное занятие</h1>
+                <p>Заполните небольшую форму. Отчество можно не указывать, остальные поля нужны, чтобы мы могли связаться с вами и подготовить занятие.</p>
+            </div>
+
+            <div class="booking-layout">
+                <div class="info-card">
+                    <h2>Как это работает</h2>
+                    <p>Выберите направление, оставьте контакты и подтвердите согласие с политикой клуба.</p>
+                    <p>После отправки заявка сохранится в этом браузере. Её можно будет посмотреть на странице «Заявки» на этом же компьютере.</p>
+                </div>
+
+                <form class="form-card" id="booking-form" novalidate>
+                    <div class="form-message" id="form-message" role="status"></div>
+
+                    <div class="form-grid">
+                        <div class="field">
+                            <label for="surname">Фамилия *</label>
+                            <input id="surname" name="surname" type="text" maxlength="60" placeholder="Иванов" required>
+                            <span class="field-error" id="surname-error"></span>
+                        </div>
+
+                        <div class="field">
+                            <label for="first-name">Имя *</label>
+                            <input id="first-name" name="firstName" type="text" maxlength="60" placeholder="Иван" required>
+                            <span class="field-error" id="first-name-error"></span>
+                        </div>
+
+                        <div class="field">
+                            <label for="patronymic">Отчество (необязательно)</label>
+                            <input id="patronymic" name="patronymic" type="text" maxlength="60" placeholder="Иванович — можно не заполнять">
+                            <span class="field-note">Это поле можно оставить пустым.</span>
+                            <span class="field-error" id="patronymic-error"></span>
+                        </div>
+
+                        <div class="field">
+                            <label for="phone">Номер телефона *</label>
+                            <input id="phone" name="phone" type="tel" maxlength="17" placeholder="+7(999)-999-99-99" required>
+                            <span class="field-note">Формат: +7(999)-999-99-99</span>
+                            <span class="field-error" id="phone-error"></span>
+                        </div>
+
+                        <div class="field field-wide">
+                            <label for="email">Почта *</label>
+                            <input id="email" name="email" type="email" maxlength="254" placeholder="Ivanov.Ivan@mail.ru" required>
+                            <span class="field-error" id="email-error"></span>
+                        </div>
+
+                        <div class="field field-wide">
+                            <label for="booking-service">Услуга *</label>
+                            <select id="booking-service" name="serviceId" required></select>
+                            <span class="field-error" id="service-error"></span>
+                        </div>
+                    </div>
+
+                    <label class="checkbox-line">
+                        <input id="policy-agreement" type="checkbox" required>
+                        <span>Соглашаюсь с политикой клуба *</span>
+                    </label>
+                    <span class="field-error" id="policy-error"></span>
+
+                    <button class="button" id="booking-submit" type="submit">Записаться</button>
+                    <p class="note">Заявка сохранится в IndexedDB браузера. Для просмотра используйте страницу «Заявки» на этом устройстве.</p>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <h3>Фитнес-клуб «Грация»</h3>
+                <p>Занимайтесь в удобном для себя темпе. Будем рады видеть вас в клубе.</p>
+            </div>
+            <div>
+                <h3>Контакты</h3>
+                <p>Телефон: +7 (324) 234-25-55</p>
+                <p>Почта: support@grafia.ru</p>
+            </div>
+            <div>
+                <h3>Страницы</h3>
+                <p><a href="index.html">Главная</a></p>
+                <p><a href="services.html">Услуги</a></p>
+                <p><a href="booking.html">Запись</a></p>
+                <p><a href="applications.html">Заявки</a></p>
+            </div>
+        </div>
+        <div class="container footer-bottom">Учебный сайт фитнес-клуба «Грация»</div>
+    </footer>
+    <script src="js/database.js"></script>
+    <script src="js/booking.js"></script>
+</body>
+</html>

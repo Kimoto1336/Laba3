@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Услуги — фитнес-клуб «Грация»</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html">Грация</a>
+            <nav class="main-nav">
+                <a href="index.html">Главная</a>
+                <a class="active" href="services.html">Услуги</a>
+                <a href="contacts.html">Контакты</a>
+            </nav>
+            <a class="button button-small" href="booking.html">Записаться</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-title">
+            <div class="container">
+                <h1>Наши услуги</h1>
+                <p>Можно начать с одного направления, а со временем попробовать и другие занятия. Выберите то, что вам интересно.</p>
+            </div>
+        </section>
+
+        <section class="section container">
+            <div class="service-grid" id="service-cards">
+                <p>Загружаем список услуг...</p>
+            </div>
+        </section>
+
+        <section class="section section-soft">
+            <div class="container">
+                <div class="calculator">
+                    <h2>Калькулятор стоимости абонемента</h2>
+                    <p>Выберите услугу, тариф и количество занятий. Абонемент рассчитывается на месяц, можно выбрать от 4 до 12 занятий.</p>
+
+                    <div class="calculator-fields">
+                        <div class="field">
+                            <label for="calc-service">Услуга</label>
+                            <select id="calc-service"></select>
+                        </div>
+                        <div class="field">
+                            <label for="calc-tariff">Тариф</label>
+                            <select id="calc-tariff">
+                                <option value="value">Выгодный — групповые занятия</option>
+                                <option value="comfort">Комфортный — мини-группа 2–3 человека</option>
+                                <option value="intensive">Усиленный — индивидуальные занятия с персональным тренером</option>
+                            </select>
+                        </div>
+                        <div class="field">
+                            <label for="calc-count">Количество занятий в месяц</label>
+                            <input id="calc-count" type="number" min="4" max="12" value="8">
+                        </div>
+                    </div>
+
+                    <div class="total-box">
+                        <p>Цена одного занятия: <strong id="unit-price">—</strong></p>
+                        <p class="total-line">Итого за месяц: <strong id="total-price">—</strong></p>
+                        <p id="calc-message" class="note">Выберите параметры для расчёта.</p>
+                    </div>
+                    <p class="note">Расчёт выполняется по таблице тарифов из приложения. Итоговая стоимость — примерная.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section container">
+            <div class="cta-block">
+                <div>
+                    <h2>Хотите попробовать?</h2>
+                    <p>Оставьте заявку, и мы свяжемся с вами по поводу первого занятия.</p>
+                </div>
+                <a class="button" href="booking.html">Записаться</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <h3>Фитнес-клуб «Грация»</h3>
+                <p>Занимайтесь в удобном для себя темпе. Будем рады видеть вас в клубе.</p>
+            </div>
+            <div>
+                <h3>Контакты</h3>
+                <p>Телефон: +7 (324) 234-25-55</p>
+                <p>Почта: support@grafia.ru</p>
+            </div>
+            <div>
+                <h3>Страницы</h3>
+                <p><a href="index.html">Главная</a></p>
+                <p><a href="services.html">Услуги</a></p>
+                <p><a href="booking.html">Запись</a></p>
+                <p><a href="applications.html">Заявки</a></p>
+            </div>
+        </div>
+        <div class="container footer-bottom">Учебный сайт фитнес-клуба «Грация»</div>
+    </footer>
+    <script src="js/database.js"></script>
+    <script src="js/services.js"></script>
+</body>
+</html>

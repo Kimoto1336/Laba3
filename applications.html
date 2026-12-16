@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Заявки — фитнес-клуб «Грация»</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html">Грация</a>
+            <nav class="main-nav">
+                <a href="index.html">Главная</a>
+                <a href="services.html">Услуги</a>
+                <a href="contacts.html">Контакты</a>
+            </nav>
+            <a class="button button-small" href="booking.html">Записаться</a>
+        </div>
+    </header>
+
+    <main class="section container">
+        <div class="page-title page-title-small">
+            <h1>Заявки на пробное занятие</h1>
+            <p>Здесь можно посмотреть заявки, отправленные через форму в этом браузере.</p>
+        </div>
+
+        <div class="admin-tools">
+            <div class="booking-total">Всего заявок: <strong id="booking-count">0</strong></div>
+            <div class="tool-buttons">
+                <button class="button button-light" id="refresh-bookings" type="button">Обновить</button>
+                <button class="button button-light" id="export-bookings" type="button">Скачать JSON</button>
+                <button class="button button-danger" id="clear-bookings" type="button">Удалить все</button>
+            </div>
+        </div>
+
+        <div class="form-message" id="applications-message" role="status"></div>
+        <div class="applications-list" id="bookings-list">
+            <p>Загружаем заявки...</p>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <h3>Фитнес-клуб «Грация»</h3>
+                <p>Занимайтесь в удобном для себя темпе. Будем рады видеть вас в клубе.</p>
+            </div>
+            <div>
+                <h3>Контакты</h3>
+                <p>Телефон: +7 (324) 234-25-55</p>
+                <p>Почта: support@grafia.ru</p>
+            </div>
+            <div>
+                <h3>Страницы</h3>
+                <p><a href="index.html">Главная</a></p>
+                <p><a href="services.html">Услуги</a></p>
+                <p><a href="booking.html">Запись</a></p>
+            </div>
+        </div>
+        <div class="container footer-bottom">Учебный сайт фитнес-клуба «Грация»</div>
+    </footer>
+    <script src="js/database.js"></script>
+    <script src="js/applications.js"></script>
+</body>
+</html>
