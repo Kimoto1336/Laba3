@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1200" viewBox="0 0 1800 1200">
+  <defs>
+    <style>
+      .heading{font:700 30px Arial,sans-serif;fill:#202020}
+      .boundary{fill:#f3f8f1;stroke:#6e956d;stroke-width:2}
+      .boundary-title{font:20px Arial,sans-serif;fill:#263b29}
+      .actor{stroke:#222;stroke-width:2.5;fill:none;stroke-linecap:round}
+      .actor-label{font:17px Arial,sans-serif;fill:#222}
+      .assoc{stroke:#333;stroke-width:1.8;fill:none}
+      .oval{fill:#fff;stroke:#333;stroke-width:1.7}
+      .oval-text{font:16px Arial,sans-serif;fill:#222;text-anchor:middle}
+      .class-box{fill:#fff;stroke:#333;stroke-width:1.8}
+      .class-title{font:700 19px Arial,sans-serif;fill:#222;text-anchor:middle}
+      .class-text{font:15px Arial,sans-serif;fill:#222}
+      .multiplicity{font:16px Arial,sans-serif;fill:#111;font-weight:700}
+      .panel-line{stroke:#b9c4b9;stroke-width:1}
+    </style>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8" fill="none" stroke="#333" stroke-width="1.2"/>
+    </marker>
+  </defs>
+  <rect width="1800" height="1200" fill="#fff"/>
+  <text class="heading" x="440" y="60" text-anchor="middle">Диаграмма прецедентов</text>
+  <text class="heading" x="1360" y="60" text-anchor="middle">Диаграмма классов</text>
+  <line class="panel-line" x1="880" y1="95" x2="880" y2="1150"/>
+
+  <!-- Use-case boundary -->
+  <rect class="boundary" x="115" y="145" width="690" height="985" rx="3"/>
+  <text class="boundary-title" x="460" y="178" text-anchor="middle">Фитнес-клуб «Грация»</text>
+
+  <!-- Actors -->
+  <g transform="translate(48 515)">
+    <circle class="actor" cx="0" cy="-42" r="15"/>
+    <path class="actor" d="M0 -27 L0 20 M-25 -5 L25 -5 M0 20 L-20 52 M0 20 L20 52"/>
+    <text class="actor-label" x="0" y="78" text-anchor="middle">Клиент</text>
+  </g>
+  <g transform="translate(846 515)">
+    <circle class="actor" cx="0" cy="-42" r="15"/>
+    <path class="actor" d="M0 -27 L0 20 M-25 -5 L25 -5 M0 20 L-20 52 M0 20 L20 52"/>
+    <text class="actor-label" x="0" y="78" text-anchor="middle">Администратор</text>
+  </g>
+  <g transform="translate(460 105)">
+    <circle class="actor" cx="0" cy="-20" r="13"/>
+    <path class="actor" d="M0 -7 L0 27 M-22 5 L22 5 M0 27 L-17 51 M0 27 L17 51"/>
+    <text class="actor-label" x="0" y="75" text-anchor="middle">Тренер</text>
+  </g>
+
+  <!-- Actor associations, behind use cases -->
+  <g class="assoc">
+    <path d="M73 473 L180 260"/>
+    <path d="M73 492 L180 395"/>
+    <path d="M73 510 L180 530"/>
+    <path d="M73 530 L180 665"/>
+    <path d="M73 550 L180 800"/>
+    <path d="M820 470 L740 260"/>
+    <path d="M820 490 L740 395"/>
+    <path d="M820 510 L740 530"/>
+    <path d="M820 530 L740 665"/>
+    <path d="M820 550 L740 800"/>
+    <path d="M820 570 L740 935"/>
+    <path d="M460 155 L460 190"/>
+    <path d="M450 155 L390 990"/>
+    <path d="M470 155 L560 990"/>
+  </g>
+
+  <!-- Use cases -->
+  <g>
+    <ellipse class="oval" cx="300" cy="260" rx="122" ry="39"/>
+    <text class="oval-text" x="300" y="266">Получить консультацию</text>
+
+    <ellipse class="oval" cx="300" cy="395" rx="122" ry="39"/>
+    <text class="oval-text" x="300" y="401">Предоставить данные</text>
+
+    <ellipse class="oval" cx="300" cy="530" rx="122" ry="39"/>
+    <text class="oval-text" x="300" y="536">Выбрать абонемент</text>
+
+    <ellipse class="oval" cx="300" cy="665" rx="122" ry="39"/>
+    <text class="oval-text" x="300" y="671">Оплатить абонемент</text>
+
+    <ellipse class="oval" cx="300" cy="800" rx="122" ry="39"/>
+    <text class="oval-text" x="300" y="806">Получить абонемент</text>
+
+    <ellipse class="oval" cx="300" cy="935" rx="122" ry="39"/>
+    <text class="oval-text" x="300" y="929"><tspan x="300">Провести индивидуальное</tspan><tspan x="300" dy="18">занятие</tspan></text>
+
+    <ellipse class="oval" cx="620" cy="260" rx="122" ry="39"/>
+    <text class="oval-text" x="620" y="254"><tspan x="620">Проконсультировать</tspan><tspan x="620" dy="18">клиента</tspan></text>
+
+    <ellipse class="oval" cx="620" cy="395" rx="122" ry="39"/>
+    <text class="oval-text" x="620" y="389"><tspan x="620">Зарегистрировать</tspan><tspan x="620" dy="18">клиента</tspan></text>
+
+    <ellipse class="oval" cx="620" cy="530" rx="122" ry="39"/>
+    <text class="oval-text" x="620" y="536">Принять оплату</text>
+
+    <ellipse class="oval" cx="620" cy="665" rx="122" ry="39"/>
+    <text class="oval-text" x="620" y="659"><tspan x="620">Оформить</tspan><tspan x="620" dy="18">абонемент</tspan></text>
+
+    <ellipse class="oval" cx="620" cy="800" rx="122" ry="39"/>
+    <text class="oval-text" x="620" y="794"><tspan x="620">Закрепить</tspan><tspan x="620" dy="18">тренера</tspan></text>
+
+    <ellipse class="oval" cx="620" cy="935" rx="122" ry="39"/>
+    <text class="oval-text" x="620" y="929"><tspan x="620">Провести групповое</tspan><tspan x="620" dy="18">занятие</tspan></text>
+
+    <rect x="225" y="1055" width="470" height="48" rx="24" fill="#fff" stroke="#333" stroke-width="1.7"/>
+    <text class="oval-text" x="460" y="1085">Вести учёт клиентов и тренеров</text>
+  </g>
+
+  <!-- Class associations, drawn before boxes -->
+  <g class="assoc">
+    <!-- Administrator registers clients -->
+    <path d="M1210 285 L1360 285"/>
+    <!-- Client owns subscriptions -->
+    <path d="M1075 370 L1075 540"/>
+    <!-- Administrator issues subscriptions -->
+    <path d="M1515 440 L1515 490 L1240 490 L1240 640"/>
+    <!-- Subscription references one service -->
+    <path d="M1240 640 L1360 640"/>
+    <!-- Trainer conducts several services -->
+    <path d="M1240 990 L1300 990 L1300 720 L1515 720"/>
+    <!-- A subscription is assigned to one trainer -->
+    <path d="M1075 750 L1075 900"/>
+    <!-- Subscription is paid -->
+    <path d="M1240 715 L1300 715 L1300 1000 L1360 1000"/>
+  </g>
+
+  <!-- Multiplicities -->
+  <g class="multiplicity">
+    <text x="1220" y="270">0..*</text><text x="1330" y="270">1</text>
+    <text x="1090" y="395">1</text><text x="1090" y="530">0..*</text>
+    <text x="1530" y="465">1</text><text x="1250" y="525">0..*</text>
+    <text x="1240" y="625">1</text><text x="1328" y="625">0..*</text>
+    <text x="1250" y="975">0..*</text><text x="1530" y="740">0..*</text>
+    <text x="1090" y="775">1</text><text x="1090" y="890">0..*</text>
+    <text x="1250" y="740">1</text><text x="1340" y="985">1</text>
+  </g>
+
+  <!-- Class: Client -->
+  <g>
+    <rect class="class-box" x="940" y="180" width="270" height="190"/>
+    <line x1="940" y1="220" x2="1210" y2="220" stroke="#333" stroke-width="1.5"/>
+    <line x1="940" y1="320" x2="1210" y2="320" stroke="#333" stroke-width="1.5"/>
+    <text class="class-title" x="1075" y="207">Клиент</text>
+    <text class="class-text" x="955" y="248">- ФИО: string</text>
+    <text class="class-text" x="955" y="272">- Адрес: string</text>
+    <text class="class-text" x="955" y="296">- Телефон, email: string</text>
+    <text class="class-text" x="955" y="345">+ предоставитьДанные()</text>
+    <text class="class-text" x="955" y="363">+ выбрать/оплатитьАбонемент()</text>
+  </g>
+
+  <!-- Class: Administrator -->
+  <g>
+    <rect class="class-box" x="1360" y="180" width="310" height="260"/>
+    <line x1="1360" y1="220" x2="1670" y2="220" stroke="#333" stroke-width="1.5"/>
+    <line x1="1360" y1="300" x2="1670" y2="300" stroke="#333" stroke-width="1.5"/>
+    <text class="class-title" x="1515" y="207">Администратор</text>
+    <text class="class-text" x="1375" y="248">- ФИО: string</text>
+    <text class="class-text" x="1375" y="274">- ID сотрудника: integer</text>
+    <text class="class-text" x="1375" y="326">+ зарегистрироватьКлиента()</text>
+    <text class="class-text" x="1375" y="348">+ принятьОплату()</text>
+    <text class="class-text" x="1375" y="370">+ оформитьАбонемент()</text>
+    <text class="class-text" x="1375" y="392">+ закрепитьТренера()</text>
+    <text class="class-text" x="1375" y="414">+ вестиУчёт()</text>
+  </g>
+
+  <!-- Class: Subscription -->
+  <g>
+    <rect class="class-box" x="940" y="540" width="300" height="210"/>
+    <line x1="940" y1="580" x2="1240" y2="580" stroke="#333" stroke-width="1.5"/>
+    <line x1="940" y1="680" x2="1240" y2="680" stroke="#333" stroke-width="1.5"/>
+    <text class="class-title" x="1090" y="567">Абонемент</text>
+    <text class="class-text" x="955" y="608">- Форма проведения: string</text>
+    <text class="class-text" x="955" y="632">- Срок действия: string</text>
+    <text class="class-text" x="955" y="656">- Стоимость: decimal</text>
+    <text class="class-text" x="955" y="710">+ активировать()</text>
+    <text class="class-text" x="955" y="733">+ проверитьСрок()</text>
+  </g>
+
+  <!-- Class: Service -->
+  <g>
+    <rect class="class-box" x="1360" y="540" width="310" height="180"/>
+    <line x1="1360" y1="580" x2="1670" y2="580" stroke="#333" stroke-width="1.5"/>
+    <line x1="1360" y1="660" x2="1670" y2="660" stroke="#333" stroke-width="1.5"/>
+    <text class="class-title" x="1515" y="567">Услуга</text>
+    <text class="class-text" x="1375" y="608">- Название: string</text>
+    <text class="class-text" x="1375" y="634">- Тип: индивидуальная/групповая</text>
+    <text class="class-text" x="1375" y="694">+ показатьОписание()</text>
+  </g>
+
+  <!-- Class: Trainer -->
+  <g>
+    <rect class="class-box" x="940" y="900" width="300" height="190"/>
+    <line x1="940" y1="940" x2="1240" y2="940" stroke="#333" stroke-width="1.5"/>
+    <line x1="940" y1="1010" x2="1240" y2="1010" stroke="#333" stroke-width="1.5"/>
+    <text class="class-title" x="1090" y="927">Тренер</text>
+    <text class="class-text" x="955" y="968">- ФИО: string</text>
+    <text class="class-text" x="955" y="992">- Специализация: string</text>
+    <text class="class-text" x="955" y="1040">+ провестиЗанятие()</text>
+  </g>
+
+  <!-- Class: Payment -->
+  <g>
+    <rect class="class-box" x="1360" y="900" width="310" height="200"/>
+    <line x1="1360" y1="940" x2="1670" y2="940" stroke="#333" stroke-width="1.5"/>
+    <line x1="1360" y1="1020" x2="1670" y2="1020" stroke="#333" stroke-width="1.5"/>
+    <text class="class-title" x="1515" y="927">Оплата</text>
+    <text class="class-text" x="1375" y="968">- Сумма: decimal</text>
+    <text class="class-text" x="1375" y="992">- Дата, способ, статус</text>
+    <text class="class-text" x="1375" y="1050">+ провестиОплату()</text>
+    <text class="class-text" x="1375" y="1075">+ подтвердитьОплату()</text>
+  </g>
+
+  <text x="900" y="1175" font-family="Arial,sans-serif" font-size="13" fill="#666">Примечание: база сайта хранит только услуги и заявки на пробное занятие; диаграмма описывает предметную область из задания.</text>
+</svg>
