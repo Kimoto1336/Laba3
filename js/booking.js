@@ -105,7 +105,7 @@ bookingForm.addEventListener("submit", async function (event) {
     }
 
     if (!phonePattern.test(fields.phone)) {
-        errors.phone = "Формат телефона: +7(322)-142-42-42.";
+        errors.phone = "Формат телефона: +7(XXX)-XXX-XX-XX. Например: +7(322)-142-42-42.";
     }
 
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(fields.email)) {
