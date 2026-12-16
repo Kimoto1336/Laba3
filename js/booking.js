@@ -4,7 +4,7 @@ const phoneField = document.getElementById("phone");
 const submitButton = document.getElementById("booking-submit");
 const messageBox = document.getElementById("form-message");
 
-const namePattern = /^[А-Яа-яЁё -]+$/;
+const namePattern = /^[А-Яа-яЁё ]+$/;
 const phonePattern = /^\+7\([0-9]{3}\)-[0-9]{3}-[0-9]{2}-[0-9]{2}$/;
 
 function setError(id, text) {
@@ -100,12 +100,12 @@ bookingForm.addEventListener("submit", async function (event) {
         errors.firstName = "Укажите имя русскими буквами.";
     }
 
-    if (fields.patronymic && !namePattern.test(fields.patronymic)) {
-        errors.patronymic = "Проверьте написание отчества.";
+    if (!fields.patronymic || !namePattern.test(fields.patronymic)) {
+        errors.patronymic = "Укажите отчество кириллицей и пробелами.";
     }
 
     if (!phonePattern.test(fields.phone)) {
-        errors.phone = "Формат телефона: +7(999)-999-99-99.";
+        errors.phone = "Формат телефона: +7(322)-142-42-42.";
     }
 
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(fields.email)) {

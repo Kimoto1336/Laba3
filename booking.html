@@ -23,7 +23,7 @@
         <div class="container">
             <div class="page-title page-title-small">
                 <h1>Запись на пробное занятие</h1>
-                <p>Заполните небольшую форму. Отчество можно не указывать, остальные поля нужны, чтобы мы могли связаться с вами и подготовить занятие.</p>
+                <p>Заполните все поля формы, укажите ФИО и контакты, выберите услугу и подтвердите согласие с политикой клуба.</p>
             </div>
 
             <div class="booking-layout">
@@ -50,16 +50,15 @@
                         </div>
 
                         <div class="field">
-                            <label for="patronymic">Отчество (необязательно)</label>
-                            <input id="patronymic" name="patronymic" type="text" maxlength="60" placeholder="Иванович — можно не заполнять">
-                            <span class="field-note">Это поле можно оставить пустым.</span>
+                            <label for="patronymic">Отчество *</label>
+                            <input id="patronymic" name="patronymic" type="text" maxlength="60" placeholder="Иванович" required>
                             <span class="field-error" id="patronymic-error"></span>
                         </div>
 
                         <div class="field">
                             <label for="phone">Номер телефона *</label>
-                            <input id="phone" name="phone" type="tel" maxlength="17" placeholder="+7(999)-999-99-99" required>
-                            <span class="field-note">Формат: +7(999)-999-99-99</span>
+                            <input id="phone" name="phone" type="tel" maxlength="17" placeholder="+7(322)-142-42-42" required>
+                            <span class="field-note">Формат: +7(322)-142-42-42</span>
                             <span class="field-error" id="phone-error"></span>
                         </div>
 
@@ -97,8 +96,9 @@
             </div>
             <div>
                 <h3>Контакты</h3>
-                <p>Телефон: +7 (324) 234-25-55</p>
+                <p>Телефон: +7 800 555 35 35</p>
                 <p>Почта: support@grafia.ru</p>
+                <p>Адрес: Комсомольский, 71/2, г. Барнаул</p>
             </div>
             <div>
                 <h3>Страницы</h3>
