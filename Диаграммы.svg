@@ -122,6 +122,8 @@
     <path d="M1075 750 L1075 900"/>
     <!-- Subscription is paid -->
     <path d="M1240 715 L1300 715 L1300 1000 L1360 1000"/>
+    <!-- Administrator accepts and records multiple payments -->
+    <path d="M1670 390 L1730 390 L1730 1010 L1670 1010"/>
   </g>
 
   <!-- Multiplicities -->
@@ -133,6 +135,7 @@
     <text x="1250" y="975">0..*</text><text x="1530" y="740">0..*</text>
     <text x="1090" y="775">1</text><text x="1090" y="890">0..*</text>
     <text x="1250" y="740">1</text><text x="1340" y="985">1</text>
+    <text x="1680" y="410">1</text><text x="1650" y="995">0..*</text>
   </g>
 
   <!-- Class: Client -->
@@ -200,14 +203,16 @@
 
   <!-- Class: Payment -->
   <g>
-    <rect class="class-box" x="1360" y="900" width="310" height="200"/>
+    <rect class="class-box" x="1360" y="900" width="310" height="220"/>
     <line x1="1360" y1="940" x2="1670" y2="940" stroke="#333" stroke-width="1.5"/>
-    <line x1="1360" y1="1020" x2="1670" y2="1020" stroke="#333" stroke-width="1.5"/>
+    <line x1="1360" y1="1055" x2="1670" y2="1055" stroke="#333" stroke-width="1.5"/>
     <text class="class-title" x="1515" y="927">Оплата</text>
     <text class="class-text" x="1375" y="968">- Сумма: decimal</text>
-    <text class="class-text" x="1375" y="992">- Дата, способ, статус</text>
-    <text class="class-text" x="1375" y="1050">+ провестиОплату()</text>
-    <text class="class-text" x="1375" y="1075">+ подтвердитьОплату()</text>
+    <text class="class-text" x="1375" y="991">- Дата: date</text>
+    <text class="class-text" x="1375" y="1014">- Способ: string</text>
+    <text class="class-text" x="1375" y="1037">- Статус: string</text>
+    <text class="class-text" x="1375" y="1082">+ провестиОплату()</text>
+    <text class="class-text" x="1375" y="1106">+ подтвердитьОплату()</text>
   </g>
 
   <text x="900" y="1175" font-family="Arial,sans-serif" font-size="13" fill="#666">Примечание: база сайта хранит только услуги и заявки на пробное занятие; диаграмма описывает предметную область из задания.</text>
